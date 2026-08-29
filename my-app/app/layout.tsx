@@ -32,9 +32,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="es"
       // scroll-pt = respaldo para el salto nativo cuando Lenis no corre
-      className={`${display.variable} ${body.variable} h-full scheme-dark scroll-pt-20 sm:scroll-pt-24 antialiased`}
+      className={`${display.variable} ${body.variable} scheme-dark scroll-pt-20 sm:scroll-pt-24 antialiased`}
     >
-      <body className="flex min-h-full flex-col bg-ink font-sans text-cream selection:bg-brand selection:text-cream">
+      <body className="flex min-h-svh flex-col bg-ink font-sans text-cream selection:bg-brand selection:text-cream">
         <MotionProvider>
           <SmoothScroll>{children}</SmoothScroll>
         </MotionProvider>

@@ -1,6 +1,8 @@
 "use client";
 
 import Lenis from "lenis";
+// Lenis pone height:auto en html/body y gestiona el bloqueo con .lenis-stopped
+import "lenis/dist/lenis.css";
 import {
   createContext,
   useContext,
